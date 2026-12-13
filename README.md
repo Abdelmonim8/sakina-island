@@ -50,7 +50,7 @@ Everything runs on your device. The app collects no data and sends nothing to an
 
 كل النسخ موجودة في [صفحة الإصدارات](https://github.com/Abdelmonim8/sakina-island/releases).
 
-> **تنبيه ويندوز:** الملفات لسه مش موقّعة، فممكن ويندوز يقول «Windows protected your PC». دوس **More info** وبعدين **Run anyway**.
+> **تنبيه ويندوز:** الملفات لسه مش موقّعة، فممكن ويندوز يطلّع رسالة تحذير زرقا أول مرة. دوس على `More info`، وبعدها على `Run anyway` عشان البرنامج يشتغل.
 
 ## المميزات
 
