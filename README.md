@@ -11,13 +11,13 @@
 
 ## Download
 
-**Latest version: 1.0.2**
+**Latest version: 1.0.3**
 
 | | |
 |---|---|
-| **Installer** (recommended) | [SakinaIsland-Setup-1.0.2.exe](https://github.com/Abdelmonim8/sakina-island/releases/download/v1.0.2/SakinaIsland-Setup-1.0.2.exe) |
+| **Installer** (recommended) | [SakinaIsland-Setup-1.0.3.exe](https://github.com/Abdelmonim8/sakina-island/releases/download/v1.0.3/SakinaIsland-Setup-1.0.3.exe) |
 | **Microsoft Store** (updates through the Store, may be an older version) | [Sakina Island](https://apps.microsoft.com/detail/9NLZ68C9H93N) |
-| **Portable** (no install) | [SakinaIsland-Portable-1.0.2.exe](https://github.com/Abdelmonim8/sakina-island/releases/download/v1.0.2/SakinaIsland-Portable-1.0.2.exe) |
+| **Portable** (no install) | [SakinaIsland-Portable-1.0.3.exe](https://github.com/Abdelmonim8/sakina-island/releases/download/v1.0.3/SakinaIsland-Portable-1.0.3.exe) |
 
 All versions are on the [Releases page](https://github.com/Abdelmonim8/sakina-island/releases).
 
@@ -25,7 +25,8 @@ All versions are on the [Releases page](https://github.com/Abdelmonim8/sakina-is
 
 ## Features
 
-- Prayer times for your city and calculation method, with reminders and the qibla direction
+- Prayer times for your city or your location, with reminders, the qibla direction and a prayer mode
+- App notifications on the island, which steps aside while you work
 - Morning and evening adhkar, daily wird, and a tasbeeh counter from anywhere
 - Control the music and video playing on your PC, and the volume of each app
 - A shelf to drop files on, clipboard history, screenshots and text from images (OCR)
@@ -44,11 +45,11 @@ Everything runs on your device. The app collects no data and sends nothing to an
 
 ## التحميل
 
-**آخر نسخة: 1.0.2**
+**آخر نسخة: 1.0.3**
 
-- **ملف التثبيت** (الأفضل): [SakinaIsland-Setup-1.0.2.exe](https://github.com/Abdelmonim8/sakina-island/releases/download/v1.0.2/SakinaIsland-Setup-1.0.2.exe)
+- **ملف التثبيت** (الأفضل): [SakinaIsland-Setup-1.0.3.exe](https://github.com/Abdelmonim8/sakina-island/releases/download/v1.0.3/SakinaIsland-Setup-1.0.3.exe)
 - **متجر مايكروسوفت** (التحديثات من المتجر، وممكن تكون نسخة أقدم): [Sakina Island](https://apps.microsoft.com/detail/9NLZ68C9H93N)
-- **النسخة المحمولة** (من غير تثبيت): [SakinaIsland-Portable-1.0.2.exe](https://github.com/Abdelmonim8/sakina-island/releases/download/v1.0.2/SakinaIsland-Portable-1.0.2.exe)
+- **النسخة المحمولة** (من غير تثبيت): [SakinaIsland-Portable-1.0.3.exe](https://github.com/Abdelmonim8/sakina-island/releases/download/v1.0.3/SakinaIsland-Portable-1.0.3.exe)
 
 كل النسخ موجودة في [صفحة الإصدارات](https://github.com/Abdelmonim8/sakina-island/releases).
 
@@ -56,7 +57,8 @@ Everything runs on your device. The app collects no data and sends nothing to an
 
 ## المميزات
 
-- مواقيت الصلاة حسب مدينتك وطريقة الحساب، مع تنبيه قبل كل صلاة واتجاه القبلة
+- مواقيت الصلاة حسب مدينتك أو مكانك، مع تنبيه قبل كل صلاة واتجاه القبلة ووضع الصلاة
+- إشعارات برامجك في الجزيرة، وبتفسح الطريق وإنت شغال
 - أذكار الصباح والمساء والورد اليومي، ومسبحة بزرار من أي مكان
 - التحكم في الموسيقى والفيديو اللي شغال على الجهاز، والصوت لكل برنامج
 - رف للملفات، وسجل للحافظة، ولقطة شاشة، وقراءة الكلام من الصور
