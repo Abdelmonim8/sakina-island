@@ -11,12 +11,13 @@
 
 ## Download
 
-**Latest version: 1.0.1**
+**Latest version: 1.0.2**
 
 | | |
 |---|---|
-| **Installer** (recommended) | [SakinaIsland-Setup-1.0.1.exe](https://github.com/Abdelmonim8/sakina-island/releases/download/v1.0.1/SakinaIsland-Setup-1.0.1.exe) |
-| **Portable** (no install) | [SakinaIsland-Portable-1.0.1.exe](https://github.com/Abdelmonim8/sakina-island/releases/download/v1.0.1/SakinaIsland-Portable-1.0.1.exe) |
+| **Installer** (recommended) | [SakinaIsland-Setup-1.0.2.exe](https://github.com/Abdelmonim8/sakina-island/releases/download/v1.0.2/SakinaIsland-Setup-1.0.2.exe) |
+| **Microsoft Store** (updates through the Store, may be an older version) | [Sakina Island](https://apps.microsoft.com/detail/9NLZ68C9H93N) |
+| **Portable** (no install) | [SakinaIsland-Portable-1.0.2.exe](https://github.com/Abdelmonim8/sakina-island/releases/download/v1.0.2/SakinaIsland-Portable-1.0.2.exe) |
 
 All versions are on the [Releases page](https://github.com/Abdelmonim8/sakina-island/releases).
 
@@ -43,10 +44,11 @@ Everything runs on your device. The app collects no data and sends nothing to an
 
 ## التحميل
 
-**آخر نسخة: 1.0.1**
+**آخر نسخة: 1.0.2**
 
-- **ملف التثبيت** (الأفضل): [SakinaIsland-Setup-1.0.1.exe](https://github.com/Abdelmonim8/sakina-island/releases/download/v1.0.1/SakinaIsland-Setup-1.0.1.exe)
-- **النسخة المحمولة** (من غير تثبيت): [SakinaIsland-Portable-1.0.1.exe](https://github.com/Abdelmonim8/sakina-island/releases/download/v1.0.1/SakinaIsland-Portable-1.0.1.exe)
+- **ملف التثبيت** (الأفضل): [SakinaIsland-Setup-1.0.2.exe](https://github.com/Abdelmonim8/sakina-island/releases/download/v1.0.2/SakinaIsland-Setup-1.0.2.exe)
+- **متجر مايكروسوفت** (التحديثات من المتجر، وممكن تكون نسخة أقدم): [Sakina Island](https://apps.microsoft.com/detail/9NLZ68C9H93N)
+- **النسخة المحمولة** (من غير تثبيت): [SakinaIsland-Portable-1.0.2.exe](https://github.com/Abdelmonim8/sakina-island/releases/download/v1.0.2/SakinaIsland-Portable-1.0.2.exe)
 
 كل النسخ موجودة في [صفحة الإصدارات](https://github.com/Abdelmonim8/sakina-island/releases).
 
