@@ -11,13 +11,13 @@
 
 ## Download
 
-**Latest version: 1.0.3**
+**Latest version: 1.0.4**
 
 | | |
 |---|---|
-| **Installer** (recommended) | [SakinaIsland-Setup-1.0.3.exe](https://github.com/Abdelmonim8/sakina-island/releases/download/v1.0.3/SakinaIsland-Setup-1.0.3.exe) |
-| **Microsoft Store** (updates through the Store, may be an older version) | [Sakina Island](https://apps.microsoft.com/detail/9NLZ68C9H93N) |
-| **Portable** (no install) | [SakinaIsland-Portable-1.0.3.exe](https://github.com/Abdelmonim8/sakina-island/releases/download/v1.0.3/SakinaIsland-Portable-1.0.3.exe) |
+| **Microsoft Store** (recommended, automatic updates) | [Sakina Island](https://apps.microsoft.com/detail/9NLZ68C9H93N) |
+| **Installer** | [SakinaIsland-Setup-1.0.4.exe](https://github.com/Abdelmonim8/sakina-island/releases/download/v1.0.4/SakinaIsland-Setup-1.0.4.exe) |
+| **Portable** (no install) | [SakinaIsland-Portable-1.0.4.exe](https://github.com/Abdelmonim8/sakina-island/releases/download/v1.0.4/SakinaIsland-Portable-1.0.4.exe) |
 
 All versions are on the [Releases page](https://github.com/Abdelmonim8/sakina-island/releases).
 
@@ -45,11 +45,11 @@ Everything runs on your device. The app collects no data and sends nothing to an
 
 ## التحميل
 
-**آخر نسخة: 1.0.3**
+**آخر نسخة: 1.0.4**
 
-- **ملف التثبيت** (الأفضل): [SakinaIsland-Setup-1.0.3.exe](https://github.com/Abdelmonim8/sakina-island/releases/download/v1.0.3/SakinaIsland-Setup-1.0.3.exe)
-- **متجر مايكروسوفت** (التحديثات من المتجر، وممكن تكون نسخة أقدم): [Sakina Island](https://apps.microsoft.com/detail/9NLZ68C9H93N)
-- **النسخة المحمولة** (من غير تثبيت): [SakinaIsland-Portable-1.0.3.exe](https://github.com/Abdelmonim8/sakina-island/releases/download/v1.0.3/SakinaIsland-Portable-1.0.3.exe)
+- **متجر مايكروسوفت** (الأفضل، وتحديثات تلقائية): [Sakina Island](https://apps.microsoft.com/detail/9NLZ68C9H93N)
+- **ملف التثبيت**: [SakinaIsland-Setup-1.0.4.exe](https://github.com/Abdelmonim8/sakina-island/releases/download/v1.0.4/SakinaIsland-Setup-1.0.4.exe)
+- **النسخة المحمولة** (من غير تثبيت): [SakinaIsland-Portable-1.0.4.exe](https://github.com/Abdelmonim8/sakina-island/releases/download/v1.0.4/SakinaIsland-Portable-1.0.4.exe)
 
 كل النسخ موجودة في [صفحة الإصدارات](https://github.com/Abdelmonim8/sakina-island/releases).
 
