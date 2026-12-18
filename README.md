@@ -11,15 +11,13 @@
 
 ## Download
 
-**Latest version: 1.0.5**
-
 | | |
 |---|---|
-| **Microsoft Store** (recommended, automatic updates) | [Sakina Island](https://apps.microsoft.com/detail/9NLZ68C9H93N) |
-| **Installer** | [SakinaIsland-Setup-1.0.5.exe](https://github.com/Abdelmonim8/sakina-island/releases/download/v1.0.5/SakinaIsland-Setup-1.0.5.exe) |
-| **Portable** (no install) | [SakinaIsland-Portable-1.0.5.exe](https://github.com/Abdelmonim8/sakina-island/releases/download/v1.0.5/SakinaIsland-Portable-1.0.5.exe) |
+| **Microsoft Store** (recommended: always the newest version, automatic updates) | [Sakina Island](https://apps.microsoft.com/detail/9NLZ68C9H93N) |
+| **Installer** | [Latest release](https://github.com/Abdelmonim8/sakina-island/releases/latest): the `Setup` file |
+| **Portable** (no install) | [Latest release](https://github.com/Abdelmonim8/sakina-island/releases/latest): the `Portable` file |
 
-All versions are on the [Releases page](https://github.com/Abdelmonim8/sakina-island/releases).
+All versions are on the [Releases page](https://github.com/Abdelmonim8/sakina-island/releases). It can be behind the Store version.
 
 > **Windows SmartScreen:** the files are not code-signed yet, so Windows may show "Windows protected your PC". Click **More info**, then **Run anyway**.
 
@@ -45,13 +43,11 @@ Everything runs on your device. The app collects no data and sends nothing to an
 
 ## التحميل
 
-**آخر نسخة: 1.0.5**
+- **متجر مايكروسوفت** (الأفضل: دايمًا أحدث نسخة، وتحديثات تلقائية): [Sakina Island](https://apps.microsoft.com/detail/9NLZ68C9H93N)
+- **ملف التثبيت**: [آخر إصدار](https://github.com/Abdelmonim8/sakina-island/releases/latest)، ملف `Setup`
+- **النسخة المحمولة** (من غير تثبيت): [آخر إصدار](https://github.com/Abdelmonim8/sakina-island/releases/latest)، ملف `Portable`
 
-- **متجر مايكروسوفت** (الأفضل، وتحديثات تلقائية): [Sakina Island](https://apps.microsoft.com/detail/9NLZ68C9H93N)
-- **ملف التثبيت**: [SakinaIsland-Setup-1.0.5.exe](https://github.com/Abdelmonim8/sakina-island/releases/download/v1.0.5/SakinaIsland-Setup-1.0.5.exe)
-- **النسخة المحمولة** (من غير تثبيت): [SakinaIsland-Portable-1.0.5.exe](https://github.com/Abdelmonim8/sakina-island/releases/download/v1.0.5/SakinaIsland-Portable-1.0.5.exe)
-
-كل النسخ موجودة في [صفحة الإصدارات](https://github.com/Abdelmonim8/sakina-island/releases).
+كل النسخ موجودة في [صفحة الإصدارات](https://github.com/Abdelmonim8/sakina-island/releases). ممكن تكون أقدم شوية من نسخة المتجر.
 
 > **تنبيه ويندوز:** الملفات لسه مش موقّعة، فممكن ويندوز يطلّع رسالة تحذير زرقا أول مرة. دوس على `More info`، وبعدها على `Run anyway` عشان البرنامج يشتغل.
 
